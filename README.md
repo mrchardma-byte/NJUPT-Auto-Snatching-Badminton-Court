@@ -1,24 +1,35 @@
 此脚本为学习交流所写，禁止用于商业行为。
 
-#运行环境和依赖说明:
+# 运行环境和依赖说明:
+
 1.环境依赖：python3.8+
+
 2.库依赖：requests，customtkinter，urllib3
+
 3.抓包软件（推荐fiddler）
+
 4.微信客户端
 
 配置好python环境后直接双击gui.py或者在cmd打开gui.py即可进入图形化界面
+
 ![alt text](./img/gui.png)
 
-#使用说明：
+# 使用说明：
+
 1.最重要的是抓包token，推荐使用fiddler抓包。
+
 （1）安装并配置好fiddler
-配置好后如图!
-[alt text](./img/fiddler.png)
+
+配置好后如图
+
+![alt text](./img/fiddler.png)
 
 （2）保持fiddler的监听，打开微信，进入南邮小程序，打开运动场地预约，点击羽毛球场地
 
 （3）立即回到fiddler，找到下方一个在headers里带有“token”的包，如图
+
 ![alt text](./img/pack.png)
+
 复制“token”的值（不要带上“token：”本身）
 
 （4）打开gui.py，在token值一栏复制刚才获得的token，在“学号”栏填入你南邮小程序登入的学号
